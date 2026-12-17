@@ -1,12 +1,19 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
-nav: false
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+nav: true
+nav_order: 4
 ---
+
+<p>
+  <a href="{{ '/assets/pdf/Dushyant_Singh_Chauhan_CV.pdf' | relative_url }}" download>
+    <i class="fa-solid fa-file-pdf"></i> Download PDF
+  </a>
+</p>
+
+<iframe
+  src="{{ '/assets/pdf/Dushyant_Singh_Chauhan_CV.pdf' | relative_url }}"
+  title="CV of Dushyant Singh Chauhan"
+  style="width: 100%; height: 85vh; border: 1px solid var(--global-divider-color);"
+></iframe>

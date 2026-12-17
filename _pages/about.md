@@ -15,7 +15,7 @@ social: true
 
 announcements:
   enabled: false
-  scrollable: true
+  scrollable: false
   limit: 5
 
 latest_posts:
@@ -53,7 +53,25 @@ Hi, I'm Dushyant 👋. I am a Postdoctoral Associate at [MBZUAI](https://mbzuai.
 My research focuses on (i) **LLM reasoning**, (ii) **AI safety & security**, (iii) **Multimodal analysis**, (iv) **Optimization**, (v) **Interpretable & Explainable AI**, and (vi) **Human-AI Interaction**.
 
 <hr>
-<h3>Latest News</h3>
+<h3>Latest News <a id="news-toggle" href="{{ '/news/' | relative_url }}" style="font-size: 0.9rem;">(see all)</a></h3>
 <div class="news-small">
 {% include news.liquid limit=true %}
 </div>
+
+<script>
+  (function () {
+    const toggle = document.getElementById("news-toggle");
+    const extra = document.querySelectorAll(".news-small .news-extra");
+    if (!extra.length) {
+      toggle.hidden = true;
+      return;
+    }
+    let expanded = false;
+    toggle.addEventListener("click", function (e) {
+      e.preventDefault();
+      expanded = !expanded;
+      extra.forEach((row) => (row.hidden = !expanded));
+      toggle.textContent = expanded ? "(show less)" : "(see all)";
+    });
+  })();
+</script>
