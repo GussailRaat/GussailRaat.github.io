@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
         },{id: "nav-contact",
           title: "Contact",
           description: "",
@@ -410,11 +417,14 @@ ninja.data = [{
           section: "News",},{id: "news-paper-accepted-at-ijcai-2026-rank-a-addressing-overcommitment-in-the-reasoning-of-gendered-economic-memes-under-multimodal-ambiguity",
           title: '🔥 Paper accepted at IJCAI 2026 (Rank A*) – “Addressing Overcommitment in the...',
           description: "",
-          section: "News",},{id: "news-paper-accepted-at-emnlp-2026-rank-a-copyshield-a-cross-level-benchmark-of-copyright-defenses-in-llms",
-          title: '🔥 Paper accepted at EMNLP 2026 (Rank A*) – “CopyShield: A Cross-Level Benchmark...',
+          section: "News",},{id: "news-paper-accepted-at-emnlp-2026-rank-a-as-an-oral-presentation-copyshield-a-cross-level-benchmark-of-copyright-defenses-in-llms",
+          title: '🔥 Paper accepted at EMNLP 2026 (Rank A*) as an 🏆 Oral Presentation...',
           description: "",
           section: "News",},{id: "news-paper-accepted-at-neurips-2026-rank-a-entropy-gated-latent-recursion",
           title: '🔥 Paper accepted at NeurIPS 2026 (Rank A*) – “Entropy-Gated Latent Recursion”.',
+          description: "",
+          section: "News",},{id: "news-paper-accepted-at-iclr-2027-rank-a-pathbalance-diagnosing-path-load-imbalance-in-dense-language-models",
+          title: '🔥 Paper accepted at ICLR 2027 (Rank A*) – “PathBalance: Diagnosing Path-Load Imbalance...',
           description: "",
           section: "News",},{id: "projects-mbzuai-x-etihad-airways",
           title: 'MBZUAI x Etihad Airways',
