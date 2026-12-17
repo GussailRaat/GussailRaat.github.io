@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that I have joined **Adroitent, Inc.** as an AI/ML Scientist.
+💼 Happy to share that I have joined **Adroitent, Inc.** as an AI/ML Scientist.
