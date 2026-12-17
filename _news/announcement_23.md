@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-📌 Happy to share that I presented our **NeurIPS 2026** poster in **Paris** -- "Entropy-Gated Latent Recursion".
+🎤 Happy to share that I presented our **NeurIPS 2026** poster in **Paris** -- "Entropy-Gated Latent Recursion".
