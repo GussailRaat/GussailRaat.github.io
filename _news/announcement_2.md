@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Paper accepted at **IJCAI 2025** (Rank A*) -- "What is Beneath Misogyny: Misogynous Memes Classification and Explanation".
+🔥 Happy to share that our paper is accepted at **IJCAI 2025** (Rank A*) as an 🏆 **Oral Presentation** -- "What is Beneath Misogyny: Misogynous Memes Classification and Explanation".

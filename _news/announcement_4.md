@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Paper accepted at **IJCAI 2026** (Rank A*) -- "Addressing Overcommitment in the Reasoning of Gendered Economic Memes under Multimodal Ambiguity".
+🔥 Happy to share that our paper is accepted at **IJCAI 2026** (Rank A*) as an 🏆 **Oral Presentation** -- "Addressing Overcommitment in the Reasoning of Gendered Economic Memes under Multimodal Ambiguity".

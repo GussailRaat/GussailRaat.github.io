@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Paper accepted at **NeurIPS 2026** (Rank A*) -- "Entropy-Gated Latent Recursion".
+🔥 Happy to share that our paper is accepted at **NeurIPS 2026** (Rank A*) -- "Entropy-Gated Latent Recursion".
