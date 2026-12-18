@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🚀 Joined **KrtrimaIQ** as a Senior AI Engineer.
+🚀 Joined <span class="venue">KrtrimaIQ</span> as a Senior AI Engineer.

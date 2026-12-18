@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🚀 Joined **IIT Patna** as a Senior Research Fellow.
+🚀 Joined <span class="venue">IIT Patna</span> as a Senior Research Fellow.

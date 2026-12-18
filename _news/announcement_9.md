@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🚀 Joined **Adroitent, Inc.** as an AI/ML Scientist.
+🚀 Joined <span class="venue">Adroitent, Inc.</span> as an AI/ML Scientist.
