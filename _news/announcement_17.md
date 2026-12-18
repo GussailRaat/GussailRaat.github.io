@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **ICMI 2021** -- "M2H2: A Multimodal Multiparty Hindi Dataset For Humor Recognition in Conversations".
+🔥 [*M2H2: A Multimodal Multiparty Hindi Dataset For Humor Recognition in Conversations*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:eQOLeE2rZwMC) accepted at <span class="venue">ICMI'21</span>.

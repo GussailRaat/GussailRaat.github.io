@@ -28,6 +28,10 @@ latest_posts:
   font-size: 0.8rem !important;
   color: gray !important;
 }
+.news-small td a,
+.news-small td a em {
+  color: var(--global-theme-color) !important;
+}
 .post-title { font-size: 2rem !important; }
 @media (min-width: 576px) {
   .profile { width: 40% !important; }

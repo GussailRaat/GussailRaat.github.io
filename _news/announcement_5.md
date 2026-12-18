@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **EMNLP 2026** (Rank A*) as an 🏆 **Oral Presentation** -- "CopyShield: A Cross-Level Benchmark of Copyright Defenses in LLMs".
+🔥 [*CopyShield: A Cross-Level Benchmark of Copyright Defenses in LLMs*](https://arxiv.org/abs/2609.01161) accepted at <span class="venue">EMNLP'26</span> as an <span class="venue venue-oral">🏆 Oral Presentation</span>.

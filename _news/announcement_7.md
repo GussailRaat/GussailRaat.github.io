@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **ICLR 2027** (Rank A*) -- "PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models".
+🔥 [*PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models*](/publications/) accepted at <span class="venue">ICLR'27</span>.

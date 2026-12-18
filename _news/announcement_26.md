@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **EMNLP 2018** (Rank A*) -- "Contextual intermodal attention for multimodal sentiment analysis".
+🔥 [*Contextual intermodal attention for multimodal sentiment analysis*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:d1gkVwhDpl0C) accepted at <span class="venue">EMNLP'18</span>.

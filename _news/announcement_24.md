@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **EMNLP 2019** (Rank A*) -- "Context-aware interactive attention for multimodal sentiment and emotion analysis".
+🔥 [*Context-aware interactive attention for multimodal sentiment and emotion analysis*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:2osOgNQ5qMEC) accepted at <span class="venue">EMNLP'19</span>.

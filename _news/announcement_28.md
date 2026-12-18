@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted in **Journal of Ambient Intelligence and Humanized Computing** (Impact Factor 5.12) -- "A person re-identification framework by inlier-set group modeling for video surveillance".
+🔥 [*A person re-identification framework by inlier-set group modeling for video surveillance*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:u-x6o8ySG0sC) accepted in <span class="venue">JAIHC</span>.

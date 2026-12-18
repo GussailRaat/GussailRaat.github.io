@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted at **AAAI 2024** (Rank A*) as an 🏆 **Oral Presentation** -- "Well, now we know! Unveiling Sarcasm: Initiating and Exploring Multimodal Conversations with Reasoning".
+🔥 [*Well, now we know! Unveiling Sarcasm: Initiating and Exploring Multimodal Conversations with Reasoning*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:mB3voiENLucC) accepted at <span class="venue">AAAI'24</span> as an <span class="venue venue-oral">🏆 Oral Presentation</span>.

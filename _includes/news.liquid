@@ -1,3 +1,22 @@
+<style>
+  .news .venue {
+    display: inline-block;
+    padding: 0 0.4em;
+    border: 1px solid color-mix(in srgb, var(--global-theme-color) 35%, transparent);
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+    color: var(--global-theme-color);
+    font-size: 0.9em;
+    font-weight: 600;
+    line-height: 1.45;
+    white-space: nowrap;
+  }
+  .news .venue-oral {
+    border-color: color-mix(in srgb, #b8860b 45%, transparent);
+    background: color-mix(in srgb, #b8860b 10%, transparent);
+    color: #9a6b00;
+  }
+</style>
 <div class="news">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
@@ -16,7 +35,7 @@
         {% endif %}
         {% for item in news %}
           <tr{% if forloop.index > news_limit %} class="news-extra" hidden{% endif %}>
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %Y' }}</th>
+            <th scope="row" style="width: 20%">{{ item.date | date: "%b'%y" }}</th>
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}

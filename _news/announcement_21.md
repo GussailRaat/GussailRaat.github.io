@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 Happy to share that our paper is accepted in **ACM Transactions on Knowledge Discovery from Data** (Impact Factor 4.681) -- "A Deep Multitask Contextual Attention Framework for Multimodal Affect Analysis".
+🔥 [*A Deep Multitask Contextual Attention Framework for Multimodal Affect Analysis*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Gs8MoW4AAAAJ&citation_for_view=Gs8MoW4AAAAJ:Tyk-4Ss8FVUC) accepted in <span class="venue">ACM TKDD</span>.
