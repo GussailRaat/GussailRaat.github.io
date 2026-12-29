@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🔥 [*PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models*](/publications/) accepted at <span class="venue">ICLR'27</span>.
+🔥 [*PathBalance: Diagnosing Path-Load Imbalance in Dense Language Models*](https://arxiv.org/abs/2612.44529) accepted at <span class="venue">ICLR'27</span>.
