@@ -54,7 +54,7 @@ latest_posts:
 
 Hi, I'm Dushyant 👋. I am a Postdoctoral Associate at [MBZUAI](https://mbzuai.ac.ae/) in Abu Dhabi, working with [Dr. Nils Lukas](https://nilslukas.github.io/). I am also leading an applied research collaboration with **Etihad Airways** on the development of a **Multilingual Conversational Chatbot** for flight booking, customer support, and other aviation services. I received my PhD from [IIT Patna](https://www.iitp.ac.in/) under [Prof. Asif Ekbal](https://ekbalasif.github.io/) and [Late Prof. Pushpak Bhattacharyya](https://www.cse.iitb.ac.in/~pb/), focused on multimodal analysis and fusion techniques.
 
-My research focuses on (i) **LLM reasoning**, (ii) **AI safety & security**, (iii) **Multimodal analysis**, (iv) **Optimization**, (v) **Interpretable & Explainable AI**, and (vi) **Human-AI Interaction**.
+My research focuses on (i) **LLM reasoning**, (ii) **Recursive self-improvement**, (iii) **AI safety & security**, (iv) **Multimodal analysis**, (v) **LLM training & optimization**, (vi) **Interpretable & Explainable AI**, and (vii) **Human-AI Interaction**.
 
 <hr>
 <h3>Latest News <a id="news-toggle" href="{{ '/news/' | relative_url }}" style="font-size: 0.9rem;">(see all)</a></h3>
